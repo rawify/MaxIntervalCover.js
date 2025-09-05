@@ -3,8 +3,8 @@
     "title": "MaxIntervalCover.js",
     "version": "0.0.1",
     "description": "The RAW MaxIntervalCover library computes the optimal subset of non-overlapping intervals that maximizes total covered length",
-    "homepage": "https://github.com/rawify/MaxIntervalCover",
-    "bugs": "https://github.com/rawify/MaxIntervalCover/issues",
+    "homepage": "https://github.com/rawify/MaxIntervalCover.js",
+    "bugs": "https://github.com/rawify/MaxIntervalCover.js/issues",
     "keywords": [
         "interval",
         "cover",
@@ -47,7 +47,7 @@
     "sideEffects": false,
     "repository": {
         "type": "git",
-        "url": "git+ssh://git@github.com/rawify/MaxIntervalCover.git"
+        "url": "git+ssh://git@github.com/rawify/MaxIntervalCover.js.git"
     },
     "funding": {
         "type": "github",
