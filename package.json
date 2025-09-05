@@ -1,0 +1,76 @@
+{
+    "name": "maxintervalcover",
+    "title": "MaxIntervalCover.js",
+    "version": "0.0.1",
+    "description": "The RAW MaxIntervalCover library computes the optimal subset of non-overlapping intervals that maximizes total covered length",
+    "homepage": "https://github.com/rawify/MaxIntervalCover",
+    "bugs": "https://github.com/rawify/MaxIntervalCover/issues",
+    "keywords": [
+        "interval",
+        "cover",
+        "interval-cover",
+        "interval-scheduling",
+        "maximum-cover",
+        "non-overlapping",
+        "subset",
+        "optimization",
+        "dynamic-programming",
+        "algorithm",
+        "schedule",
+        "range"
+    ],
+    "private": false,
+    "main": "./dist/maxintervalcover.js",
+    "module": "./dist/maxintervalcover.mjs",
+    "browser": "./dist/maxintervalcover.min.js",
+    "unpkg": "./dist/maxintervalcover.min.js",
+    "types": "./maxintervalcover.d.ts",
+    "exports": {
+        ".": {
+            "types": {
+                "import": "./maxintervalcover.d.mts",
+                "require": "./maxintervalcover.d.ts"
+            },
+            "import": "./dist/maxintervalcover.mjs",
+            "require": "./dist/maxintervalcover.js",
+            "browser": "./dist/maxintervalcover.min.js"
+        },
+        "./package.json": "./package.json"
+    },
+    "typesVersions": {
+        "<4.7": {
+            "*": [
+                "maxintervalcover.d.ts"
+            ]
+        }
+    },
+    "sideEffects": false,
+    "repository": {
+        "type": "git",
+        "url": "git+ssh://git@github.com/rawify/MaxIntervalCover.git"
+    },
+    "funding": {
+        "type": "github",
+        "url": "https://github.com/sponsors/rawify"
+    },
+    "author": {
+        "name": "Robert Eisele",
+        "email": "robert@raw.org",
+        "url": "https://raw.org/"
+    },
+    "license": "MIT",
+    "engines": {
+        "node": "*"
+    },
+    "directories": {
+        "test": "tests"
+    },
+    "scripts": {
+        "test": "mocha tests/*.js",
+        "build": "crude-build MaxIntervalCover"
+    },
+    "devDependencies": {
+        "crude-build": "^0.1.2",
+        "mocha": "^11.7.2"
+    }
+}
