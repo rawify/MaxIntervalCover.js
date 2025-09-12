@@ -35,7 +35,7 @@ yarn add maxintervalcover
 Alternatively, download or clone the repository:
 
 ```bash
-git clone https://github.com/rawify/MaxIntervalCover
+git clone https://github.com/rawify/MaxIntervalCover.js
 ```
 
 ## Usage
@@ -71,7 +71,7 @@ console.log(result);
 ```javascript
 const intervals = [[1, 3], [2, 14], [4, 10]];
 const result = MaxIntervalCover(intervals);
-// -> [ { a: 2, b: 14, idx: 1, weight: 12 } ]
+// -> [ { a: 2, b: 14 } ]
 ```
 
 ### Closed Intervals
@@ -104,9 +104,7 @@ Computes the maximum interval coverage.
 
 ## Coding Style
 
-Like all my libraries, MaxIntervalCover is written to minimize size after compression
-with Google Closure Compiler in advanced mode. The code style is optimized to maximize compressibility.
-If you extend the library, please preserve this style.
+Like all my libraries, MaxIntervalCover.js is written to minimize size after compression with Google Closure Compiler in advanced mode. The code style is optimized to maximize compressibility. If you extend the library, please preserve this style.
 
 ## Building the library
 
